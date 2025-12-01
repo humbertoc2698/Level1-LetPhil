@@ -1,0 +1,23 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    /* height: 100vh; */
+}
+
+h2{
+    text-align: center;
+}
+
+.box{
+    width: 500px;
+    padding: 20px;
+    border: 2px solid black;
+    /* text-align: center; */
+}
+
+.highlight{
+    background-color: yellow;
+    font-weight: bold;
+}
